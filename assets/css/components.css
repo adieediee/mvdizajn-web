@@ -645,7 +645,7 @@ a.project-tile:hover .project-tile__media img { transform: scale(1.03); }
   align-items: start;
 }
 .intro-me__img { grid-column: 1 / 6; }
-.intro-me__img img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
+.intro-me__img img { width: 100%; max-width: 402px; aspect-ratio: 4 / 5; object-fit: cover; }
 .intro-me__img figcaption,
 .strip__item figcaption { margin-top: 10px; font-size: var(--fs-small); color: var(--c-ink-soft); }
 .intro-me__text {
@@ -671,7 +671,13 @@ a.project-tile:hover .project-tile__media img { transform: scale(1.03); }
   background: var(--c-bg-alt);
 }
 .intro-me__ph { font-size: var(--fs-small); color: var(--c-ink-soft); }
-.intro-me__text .intro-me__sign { margin-top: var(--s-2); font-size: var(--fs-h4); font-weight: 500; letter-spacing: var(--ls-heading); color: var(--c-ink); }
+.intro-me__sign {
+  display: block;
+  width: clamp(200px, 20vw, 280px);
+  height: auto;
+  margin-top: var(--s-4);
+  color: var(--c-ink); /* her own signature (SVG), drawn in the text colour */
+}
 
 /* Tally: one big number, then the portfolio split by type with proportional bars */
 .tally {
