@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="sk" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MV DIZAJN – interiérový dizajn, Trnava</title>
+  <meta name="description" content="Ing. Mária Velická navrhuje interiéry bytov, rodinných domov a komerčných priestorov v Trnave a okolí. Návrh aj realizácia interiéru.">
+  <script>
+    (function () { var d = document.documentElement; d.classList.remove('no-js'); d.classList.add('js'); try { if (sessionStorage.getItem('mv-veil')) { sessionStorage.removeItem('mv-veil'); d.classList.add('is-entering'); setTimeout(function () { d.classList.add('is-entered'); }, 2500); } } catch (e) {} setTimeout(function () { d.classList.add('is-ready'); }, 3500); if (!d.classList.contains('is-entering') && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) { d.classList.add('is-intro'); setTimeout(function () { d.classList.remove('is-intro'); }, 3500); } })();
+  </script>
+  <link rel="preload" href="assets/fonts/inter-tight-latin-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-tight-latin-ext-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-tight-latin-500.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-tight-latin-ext-500.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Preskočiť na obsah</a>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="mv-mark" viewBox="0 0 768 577">
+      <path d="M96 0H288L384 289L288 577Z"/>
+      <path d="M0 577L96 481L192 577Z"/>
+      <path d="M480 0H768L672 96V481L768 577H384L480 481Z"/>
+    </symbol>
+  </svg>
+
+  <header class="site-header" data-header>
+    <a class="logo" href="index.html" aria-label="MV DIZAJN, úvodná stránka">
+      <svg class="logo__mark" aria-hidden="true"><use href="#mv-mark"/></svg>
+      <span class="logo__text">MV DIZAJN</span>
+    </a>
+    <nav class="nav" aria-label="Hlavná navigácia">
+      <ul>
+        <li><a href="projekty.html">Projekty</a></li>
+        <li><a href="sluzby.html">Služby</a></li>
+        <li><a href="o-mne.html">O mne</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+      </ul>
+    </nav>
+    <a class="link header__cta" href="kontakt.html#dopyt">Nezáväzný dopyt</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" data-menu-toggle>
+      <span class="menu-toggle__label">Menu</span>
+    </button>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" data-mobile-menu hidden>
+    <nav aria-label="Mobilná navigácia">
+      <ul>
+        <li><a href="projekty.html">Projekty</a></li>
+        <li><a href="sluzby.html">Služby</a></li>
+        <li><a href="o-mne.html">O mne</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn--dark" href="kontakt.html#dopyt">Nezáväzný dopyt</a>
+  </div>
+
+  <main id="main">
+
+    <!-- Hero -->
+    <section class="hero" data-hero>
+      <div class="hero__media" data-hero-media>
+        <img src="assets/img/rd-sucha-jedalen.jpg" alt="Jedáleň rodinného domu v Suchej nad Parnou s dreveným stolom, koženými stoličkami, sklenenými guľovými svietidlami a bielou knižnicou na mramorovej stene" fetchpriority="high">
+      </div>
+      <div class="hero__content">
+        <h1 class="hero__title" data-hero-title>
+          <span class="line"><span>Tam, kde si</span></span>
+          <span class="line line--2"><span>architektúra</span></span>
+          <span class="line line--3"><span>tyká so životom</span></span>
+        </h1>
+        <div class="hero__aside" data-hero-aside>
+          <p>Navrhujem byty, rodinné domy aj prevádzky v Trnave a okolí. Kreslím ich tak, aby sa podľa návrhu dalo naozaj stavať.</p>
+          <a class="btn btn--light" href="kontakt.html#dopyt">Nezáväzný dopyt</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Statement with scattered photos -->
+    <section class="statement" data-statement>
+      <figure class="statement__img statement__img--1" data-speed="0.35">
+        <img src="assets/img/studentska-izba-06.jpg" alt="Študentská izba s pohovkou, písacím stolom a policami" loading="lazy">
+      </figure>
+      <p class="statement__text" data-split>Mám rada jednoduchú krásu a veci, ktoré obstoja aj v pondelok o siedmej ráno, keď sa celá rodina tlačí v kuchyni. Už viac ako desať rokov spájam vaše predstavy s tým, čo viem o svetle, mierke a kompozícii.</p>
+      <figure class="statement__img statement__img--2" data-speed="0.18">
+        <img src="assets/img/studentska-izba-03.jpg" alt="Izba s posteľou, okrúhlym kobercom a vstavanými skriňami" loading="lazy">
+      </figure>
+      <figure class="statement__img statement__img--3" data-speed="0.5">
+        <img src="assets/img/studentska-izba-07.jpg" alt="Pracovný kútik pri okne s policou a zelenou stoličkou" loading="lazy">
+      </figure>
+    </section>
+
+    <!-- About + numbers -->
+    <section class="about" id="o-mne">
+      <div class="about__intro">
+        <h2 class="h2" data-split>Mária Velická</h2>
+        <p class="about__lead">Interiérová dizajnérka z Trnavy. Najčastejšie navrhujem byty, rodinné domy a detské izby. Občas príde zadanie, aké by ste nečakali, napríklad čerpacia stanica v Dojči alebo knižnica v Dolnej Krupej.</p>
+      </div>
+      <figure class="about__img">
+        <img src="assets/img/studentska-izba-05.jpg" alt="Izba s posteľou pod policami a skriňou s lamelami" loading="lazy">
+      </figure>
+      <div class="stats" data-stats>
+        <div class="stats__cell">
+          <p class="stats__num">10+</p>
+          <p class="stats__label">rokov navrhujem interiéry, v ktorých sa potom naozaj žije</p>
+        </div>
+        <div class="stats__cell">
+          <p class="stats__num">60+</p>
+          <p class="stats__label">projektov, od detskej izby po materskú škôlku</p>
+        </div>
+        <div class="stats__cell">
+          <p class="stats__num">26 €</p>
+          <p class="stats__label">za m² návrhu interiéru. Malú miestnosť do 15 m² navrhnem za 390 €.</p>
+        </div>
+        <div class="stats__cell stats__cell--dark">
+          <p>Napíšte mi. Stačí pôdorys a pár fotiek z mobilu, z toho už viem povedať, kde začať.</p>
+          <a class="link link--on-dark" href="sluzby.html#postup">Ako prebieha spolupráca</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="projects" id="projekty">
+      <div class="section-head">
+        <h2 class="h2" data-split>Projekty</h2>
+      </div>
+
+      <div class="project-stack">
+        <a class="project-card" href="projekt.html">
+          <div class="project-card__media"><img src="assets/img/studentska-izba-01.jpg" alt="Študentská izba so svetlými skriňami, lamelovou stenou a ružovou stoličkou" loading="lazy"></div>
+          <div class="project-card__title">
+            <h3>Študentská izba</h3>
+            <p>Trnava</p>
+          </div>
+        </a>
+        <a class="project-card" href="projekty.html">
+          <div class="project-card__media"><img src="assets/img/central-dojc-c5.jpg" alt="Obývačka s tehlovou sedačkou, machovým obrazom a jedálenským stolom" loading="lazy"></div>
+          <div class="project-card__title">
+            <h3>Bytový súbor Centrál</h3>
+            <p>Dojč</p>
+          </div>
+        </a>
+        <a class="project-card" href="projekty.html">
+          <div class="project-card__media"><img src="assets/img/rd-cifer-pac.jpg" alt="Zelená kuchyňa s ostrovčekom, knižnicou a dreveným stolom" loading="lazy"></div>
+          <div class="project-card__title">
+            <h3>Rodinný dom</h3>
+            <p>Cífer-Pác</p>
+          </div>
+        </a>
+        <a class="project-card" href="projekty.html">
+          <div class="project-card__media"><img src="assets/img/ms-senica.jpg" alt="Trieda materskej škôlky s nízkymi stolíkmi a stoličkami" loading="lazy"></div>
+          <div class="project-card__title">
+            <h3>Materská škôlka</h3>
+            <p>Senica</p>
+          </div>
+        </a>
+        <a class="project-card" href="projekty.html">
+          <div class="project-card__media"><img src="assets/img/detska-izba-trnava-05.jpg" alt="Detská izba s rozkladacou pohovkou, obrazmi a komodou" loading="lazy"></div>
+          <div class="project-card__title">
+            <h3>Detská izba</h3>
+            <p>Trnava</p>
+          </div>
+        </a>
+      </div>
+
+      <div class="projects__more">
+        <a class="btn btn--dark" href="projekty.html">Všetky projekty</a>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="services" id="sluzby">
+      <div class="section-head">
+        <h2 class="h2" data-split>Služby</h2>
+      </div>
+
+      <div class="services__body" data-services>
+        <div class="services__list" role="tablist" aria-label="Služby">
+          <button class="service-tab is-active" role="tab" id="tab-1" aria-controls="panel-1" aria-selected="true">
+            <span class="service-tab__num">01</span><span class="service-tab__name">Návrh interiéru</span>
+          </button>
+          <button class="service-tab" role="tab" id="tab-2" aria-controls="panel-2" aria-selected="false" tabindex="-1">
+            <span class="service-tab__num">02</span><span class="service-tab__name">3D vizualizácie</span>
+          </button>
+          <button class="service-tab" role="tab" id="tab-3" aria-controls="panel-3" aria-selected="false" tabindex="-1">
+            <span class="service-tab__num">03</span><span class="service-tab__name">Materiály a nábytok</span>
+          </button>
+          <button class="service-tab" role="tab" id="tab-4" aria-controls="panel-4" aria-selected="false" tabindex="-1">
+            <span class="service-tab__num">04</span><span class="service-tab__name">Realizácia interiéru</span>
+          </button>
+          <button class="service-tab" role="tab" id="tab-5" aria-controls="panel-5" aria-selected="false" tabindex="-1">
+            <span class="service-tab__num">05</span><span class="service-tab__name">Komerčné priestory</span>
+          </button>
+        </div>
+
+        <div class="services__panels">
+          <div class="service-panel is-active" role="tabpanel" id="panel-1" aria-labelledby="tab-1">
+            <div class="service-panel__media"><img src="assets/img/studentska-izba-04.jpg" alt="Návrh izby s posteľou, písacím stolom a policami" loading="lazy"></div>
+            <p>Dispozícia, rozmiestnenie nábytku a svetiel, farby a materiály v jednej štúdii. Cena je 26 € za m² alebo 390 € za miestnosť do 15 m².</p>
+            <a class="btn btn--dark" href="sluzby.html#navrh">Viac o návrhu interiéru</a>
+          </div>
+          <div class="service-panel" role="tabpanel" id="panel-2" aria-labelledby="tab-2" hidden>
+            <div class="service-panel__media"><img src="assets/img/studentska-izba-02.jpg" alt="3D vizualizácia izby s posteľou a lamelovou skriňou" loading="lazy"></div>
+            <p>Interiér uvidíte skôr, než sa začne búrať. Z vizualizácií sa ľahšie rozhoduje o farbách, svetle aj o tom, či sa tam pohovka naozaj zmestí.</p>
+            <a class="btn btn--dark" href="sluzby.html#vizualizacie">Viac o vizualizáciách</a>
+          </div>
+          <div class="service-panel" role="tabpanel" id="panel-3" aria-labelledby="tab-3" hidden>
+            <div class="service-panel__media"><img src="assets/img/central-dojc-b3-alt2.jpg" alt="Svetlá obývačka s béžovou sedačkou, knižnicou a okrúhlym stolom" loading="lazy"></div>
+            <p>Podlahy, obklady, svietidlá a nábytok vyberieme spolu. Dostanete zoznam s konkrétnymi produktmi, nie len inšpiráciu.</p>
+            <a class="btn btn--dark" href="sluzby.html#materialy">Viac o výbere materiálov</a>
+          </div>
+          <div class="service-panel" role="tabpanel" id="panel-4" aria-labelledby="tab-4" hidden>
+            <div class="service-panel__media"><img src="assets/img/kuchyna-trnava-03.jpg" alt="Béžová kuchyňa v tvare U s oknom nad drezom" loading="lazy"></div>
+            <p>Pripravím projekt k realizácii s výkresmi, podľa ktorých remeselníci vedia pracovať. Cenu dohodneme podľa rozsahu.</p>
+            <a class="btn btn--dark" href="sluzby.html#realizacia">Viac o realizácii</a>
+          </div>
+          <div class="service-panel" role="tabpanel" id="panel-5" aria-labelledby="tab-5" hidden>
+            <div class="service-panel__media"><img src="assets/img/ms-senica.jpg" alt="Trieda materskej škôlky s nízkymi stolíkmi a stoličkami" loading="lazy"></div>
+            <p>Kancelárie, prevádzky aj verejné priestory. Navrhovala som napríklad materskú škôlku a sídlo firmy v Senici, knižnicu v Dolnej Krupej aj čerpaciu stanicu v Dojči.</p>
+            <a class="btn btn--dark" href="sluzby.html#komercne">Viac o komerčných priestoroch</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    </main>
+
+  <footer class="site-footer" id="kontakt">
+    <div class="footer__cta">
+      <h2 class="h2">Napíšte mi, aký priestor chcete zmeniť</h2>
+      <div class="footer__contact">
+        <a class="footer__big-link" href="mailto:maria.velicka@mvdizajn.sk">maria.velicka@mvdizajn.sk</a>
+        <a class="footer__big-link" href="tel:+421905797493">+421 905 797 493</a>
+        <a class="btn btn--sand" href="kontakt.html#dopyt">Nezáväzný dopyt</a>
+      </div>
+    </div>
+
+    <div class="footer__cols">
+      <div class="footer__col">
+        <h3 class="footer__heading">Navigácia</h3>
+        <ul>
+          <li><a class="footer__link" href="projekty.html">Projekty</a></li>
+          <li><a class="footer__link" href="sluzby.html">Služby</a></li>
+          <li><a class="footer__link" href="o-mne.html">O mne</a></li>
+          <li><a class="footer__link" href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h3 class="footer__heading">Ateliér</h3>
+        <address>
+          Dúhová ulica 8967<br>
+          917 01 Trnava
+        </address>
+      </div>
+      <div class="footer__col">
+        <h3 class="footer__heading">Fakturačné údaje</h3>
+        <p>MV DIZAJN s.r.o.<br>IČO 53 036 557 · DIČ 2121232410<br>Zapísaná v OR Okresného súdu Trnava, odd. Sro, vl. č. 46563/T</p>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <p>© <span data-year>2026</span> MV DIZAJN s.r.o.</p>
+      <a class="footer__link" href="ochrana-osobnych-udajov.html">Ochrana osobných údajov</a>
+      <svg class="footer__mark" aria-hidden="true"><use href="#mv-mark"/></svg>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/SplitText.min.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+# Only the static site goes to the repo; everything else stays local
+/*
+!/.gitignore
+!/index.html
+!/projekty.html
+!/projekt.html
+!/sluzby.html
+!/o-mne.html
+!/kontakt.html
+!/ochrana-osobnych-udajov.html
+!/assets/

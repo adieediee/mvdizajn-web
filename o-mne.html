@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="sk" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>O mne – MV DIZAJN</title>
+  <meta name="description" content="Ing. Mária Velická, interiérová dizajnérka z Trnavy. Už viac ako desať rokov navrhuje byty, domy aj komerčné priestory.">
+  <script>
+    (function () { var d = document.documentElement; d.classList.remove('no-js'); d.classList.add('js'); try { if (sessionStorage.getItem('mv-veil')) { sessionStorage.removeItem('mv-veil'); d.classList.add('is-entering'); setTimeout(function () { d.classList.add('is-entered'); }, 2500); } } catch (e) {} setTimeout(function () { d.classList.add('is-ready'); }, 3500);  })();
+  </script>
+  <link rel="preload" href="assets/fonts/inter-tight-latin-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-tight-latin-ext-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-tight-latin-500.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-tight-latin-ext-500.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Preskočiť na obsah</a>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="mv-mark" viewBox="0 0 768 577">
+      <path d="M96 0H288L384 289L288 577Z"/>
+      <path d="M0 577L96 481L192 577Z"/>
+      <path d="M480 0H768L672 96V481L768 577H384L480 481Z"/>
+    </symbol>
+  </svg>
+
+  <header class="site-header" data-header>
+    <a class="logo" href="index.html" aria-label="MV DIZAJN, úvodná stránka">
+      <svg class="logo__mark" aria-hidden="true"><use href="#mv-mark"/></svg>
+      <span class="logo__text">MV DIZAJN</span>
+    </a>
+    <nav class="nav" aria-label="Hlavná navigácia">
+      <ul>
+        <li><a href="projekty.html">Projekty</a></li>
+        <li><a href="sluzby.html">Služby</a></li>
+        <li><a href="o-mne.html" aria-current="page">O mne</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+      </ul>
+    </nav>
+    <a class="link header__cta" href="kontakt.html#dopyt">Nezáväzný dopyt</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" data-menu-toggle>
+      <span class="menu-toggle__label">Menu</span>
+    </button>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" data-mobile-menu hidden>
+    <nav aria-label="Mobilná navigácia">
+      <ul>
+        <li><a href="projekty.html">Projekty</a></li>
+        <li><a href="sluzby.html">Služby</a></li>
+        <li><a href="o-mne.html" aria-current="page">O mne</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn--dark" href="kontakt.html#dopyt">Nezáväzný dopyt</a>
+  </div>
+
+  <main id="main">
+    <section class="page-head">
+      <h1 class="page-head__title" data-title><span class="line"><span>O mne</span></span></h1>
+      <p class="page-head__lead">Ing. Mária Velická, MV DIZAJN s.r.o., Trnava</p>
+    </section>
+
+    <section class="intro-me">
+      <figure class="intro-me__img intro-me__img--placeholder" aria-label="Miesto pre fotku">
+        <p class="intro-me__ph">Sem príde fotka Márie Velickej</p>
+      </figure>
+      <div class="intro-me__text">
+        <p class="intro-me__statement" data-split>Tam, kde si architektúra tyká so životom...</p>
+        <p>Som dizajnérka, milujúca moderný dizajn, jednoduchú krásu a kreatívne praktické riešenia. Už viac ako desať rokov spájam Vaše predstavy s mojimi skúsenosťami a kompozičným cítením pre dosiahnutie unikátneho interiéru.</p>
+        <p class="intro-me__sign">Mária Velická</p>
+      </div>
+    </section>
+
+    <section class="tally" aria-labelledby="tally-title" data-tally>
+      <div class="tally__total">
+        <p class="tally__num" id="tally-title">60</p>
+        <p class="tally__label">projektov v portfóliu</p>
+      </div>
+      <ul class="tally__list">
+        <li class="tally__row">
+          <span class="tally__name">Byty a apartmány</span>
+          <span class="tally__bar" style="--w: 1.000" aria-hidden="true"></span>
+          <span class="tally__count">21</span>
+        </li>
+        <li class="tally__row">
+          <span class="tally__name">Rodinné domy</span>
+          <span class="tally__bar" style="--w: 0.619" aria-hidden="true"></span>
+          <span class="tally__count">13</span>
+        </li>
+        <li class="tally__row">
+          <span class="tally__name">Detské a študentské izby</span>
+          <span class="tally__bar" style="--w: 0.619" aria-hidden="true"></span>
+          <span class="tally__count">13</span>
+        </li>
+        <li class="tally__row">
+          <span class="tally__name">Komerčné a verejné priestory</span>
+          <span class="tally__bar" style="--w: 0.286" aria-hidden="true"></span>
+          <span class="tally__count">6</span>
+        </li>
+        <li class="tally__row">
+          <span class="tally__name">Kuchyne a denné časti</span>
+          <span class="tally__bar" style="--w: 0.238" aria-hidden="true"></span>
+          <span class="tally__count">5</span>
+        </li>
+        <li class="tally__row">
+          <span class="tally__name">Redizajn a iné</span>
+          <span class="tally__bar" style="--w: 0.095" aria-hidden="true"></span>
+          <span class="tally__count">2</span>
+        </li>
+      </ul>
+    </section>
+
+    <section class="strip" data-strip>
+      <div class="section-head">
+        <h2 class="h2" data-split>Z mojich návrhov</h2>
+      </div>
+      <div class="strip__viewport" data-strip-viewport>
+        <div class="strip__track" data-strip-track>
+          <figure class="strip__item"><img src="assets/img/central-dojc-c5.jpg" alt="Obývačka s tehlovou sedačkou, machovým obrazom a jedálenským stolom" loading="lazy"><figcaption>Bytový súbor CENTRÁL DOJČ – Byt C5</figcaption></figure>
+          <figure class="strip__item strip__item--tall"><img src="assets/img/studentska-izba-03.jpg" alt="Izba s posteľou, okrúhlym kobercom a vstavanými skriňami" loading="lazy"><figcaption>Študentská izba Trnava 03</figcaption></figure>
+          <figure class="strip__item"><img src="assets/img/rd-cifer-pac.jpg" alt="Zelená kuchyňa s ostrovčekom, knižnicou a dreveným stolom" loading="lazy"><figcaption>Rodinný dom CÍFER-PÁC</figcaption></figure>
+          <figure class="strip__item"><img src="assets/img/detska-izba-trnava-05.jpg" alt="Detská izba s rozkladacou pohovkou, obrazmi a komodou" loading="lazy"><figcaption>Detská izba Trnava 05</figcaption></figure>
+          <figure class="strip__item strip__item--tall"><img src="assets/img/studentska-izba-08.jpg" alt="Písací stôl s ružovou stoličkou a lampou" loading="lazy"><figcaption>Študentská izba Trnava 03</figcaption></figure>
+          <figure class="strip__item"><img src="assets/img/ms-senica.jpg" alt="Trieda materskej škôlky s nízkymi stolíkmi a stoličkami" loading="lazy"><figcaption>Materská škôlka Senica</figcaption></figure>
+          <figure class="strip__item"><img src="assets/img/central-dojc-b2-alt1.jpg" alt="Obývačka so sivou sedačkou, zelenými vankúšmi a kuchyňou v pozadí" loading="lazy"><figcaption>Bytový súbor CENTRÁL DOJČ – Byt B2 alt 1</figcaption></figure>
+        </div>
+      </div>
+      <div class="strip__more">
+        <a class="btn btn--dark" href="projekty.html">Všetky projekty</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="kontakt">
+    <div class="footer__cta">
+      <h2 class="h2">Napíšte mi, aký priestor chcete zmeniť</h2>
+      <div class="footer__contact">
+        <a class="footer__big-link" href="mailto:maria.velicka@mvdizajn.sk">maria.velicka@mvdizajn.sk</a>
+        <a class="footer__big-link" href="tel:+421905797493">+421 905 797 493</a>
+        <a class="btn btn--sand" href="kontakt.html#dopyt">Nezáväzný dopyt</a>
+      </div>
+    </div>
+
+    <div class="footer__cols">
+      <div class="footer__col">
+        <h3 class="footer__heading">Navigácia</h3>
+        <ul>
+          <li><a class="footer__link" href="projekty.html">Projekty</a></li>
+          <li><a class="footer__link" href="sluzby.html">Služby</a></li>
+          <li><a class="footer__link" href="o-mne.html">O mne</a></li>
+          <li><a class="footer__link" href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h3 class="footer__heading">Ateliér</h3>
+        <address>
+          Dúhová ulica 8967<br>
+          917 01 Trnava
+        </address>
+      </div>
+      <div class="footer__col">
+        <h3 class="footer__heading">Fakturačné údaje</h3>
+        <p>MV DIZAJN s.r.o.<br>IČO 53 036 557 · DIČ 2121232410<br>Zapísaná v OR Okresného súdu Trnava, odd. Sro, vl. č. 46563/T</p>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <p>© <span data-year>2026</span> MV DIZAJN s.r.o.</p>
+      <a class="footer__link" href="ochrana-osobnych-udajov.html">Ochrana osobných údajov</a>
+      <svg class="footer__mark" aria-hidden="true"><use href="#mv-mark"/></svg>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/SplitText.min.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
